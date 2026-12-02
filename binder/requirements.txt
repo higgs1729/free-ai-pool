@@ -1,0 +1,5 @@
+# Binder で起動したときに入るライブラリ
+numpy
+matplotlib
+opencv-python-headless<5
+pandas
