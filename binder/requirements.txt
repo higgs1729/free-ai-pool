@@ -2,3 +2,4 @@
 numpy
 matplotlib
 opencv-python-headless<5
+pandas

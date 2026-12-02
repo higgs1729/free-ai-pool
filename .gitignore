@@ -2,3 +2,4 @@
 __pycache__/
 # ノートブックが自動でダウンロードするモデル
 lesson07/models/
+lesson07/images_extra/
