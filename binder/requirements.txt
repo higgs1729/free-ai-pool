@@ -1,0 +1,14 @@
+# Binder で起動したときに最初から入っているライブラリ
+# (Colab にはほぼ全部プリインストール済み)
+# 追加したいものはここに追記するか、ノートブック内で %pip install してください
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+plotly
+ipywidgets
+tqdm
+requests
+openpyxl
